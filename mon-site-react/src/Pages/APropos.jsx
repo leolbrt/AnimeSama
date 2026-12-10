@@ -11,10 +11,11 @@ export default function APropos() {
       <section aria-labelledby="titre-techno">
         <h2 id="titre-techno">Technologies utilisées</h2>
         <ul>
-          <li>HTML</li>
-          <li>CSS</li>
+          <li>HTML 5 sémantique</li>
+          <li>CSS 3</li>
           <li>Javascript</li>
           <li>React</li>
+          <li>npm</li>
         </ul>
       </section>
 
