@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anime Sama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <a class="brand" href="#">Anime Sama</a>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="#catalogue">Catalogue</a>
+      <a href="#planning">Planning</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre">
+      <h1 id="titre">Trouve ton prochain animé</h1>
+    </section>
+
+    <section id="catalogue" aria-labelledby="titre-catalogue">
+      <h2 id="titre-catalogue">Catalogue</h2>
+      <div class="filters" role="search">
+        <label>Rechercher un titre <input type="search" id="search" autocomplete="off"></label>
+        <label>Genre
+          <select id="genre">
+            <option value="">Tous les genres</option>
+            <option>Action</option>
+            <option>Aventure</option>
+            <option>Comédie</option>
+          </select>
+        </label>
+        <button type="button" id="reset">Réinitialiser</button>
+      </div>
+      <p id="count" role="status"></p>
+      <ul id="grid" class="grid">
+        <li data-genre="Action"><img class="poster" src="../img/jjk.webp" alt="Jujutsu Kaisen"><h3>Jujutsu Kaisen</h3><p>Action, Dark Fantasy</p></li>
+        <li data-genre="Aventure"><img class="poster" src="../img/one-piece.webp" alt="One Piece"><h3>One Piece</h3><p>Aventure, Fantasy</p></li>
+        <li data-genre="Comédie"><img class="poster" src="../img/gto.webp" alt="GTO"><h3>GTO : Great Teacher Onizuka</h3><p>Comédie, Romance</p></li>
+        <li data-genre="Action"><img class="poster" src="../img/demon-slayer.webp" alt="Demon Slayer"><h3>Demon Slayer</h3><p>Action, Onirique</p></li>
+        <li data-genre="Action"><img class="poster" src="../img/snk-image.webp" alt="L’Attaque des Titans"><h3>L’Attaque des Titans</h3><p>Action, Fantasy</p></li>
+        <li data-genre="Comédie"><img class="poster" src="../img/assassination.webp" alt="Assassination Classroom"><h3>Assassination Classroom</h3><p>Comédie, Action</p></li>
+      </ul>
+    </section>
+
+    <section id="planning" aria-labelledby="titre-planning">
+      <h2 id="titre-planning">Planning de la semaine</h2>
+      <div class="week">
+        <article><h3>Lundi</h3><p>One Piece, GTO : Great Teacher Onizuka, Assassination Classroom 18 h</p></article>
+        <article><h3>Mercredi</h3><p>Demon Slayer, One Piece (scan) 17 h</p></article>
+        <article><h3>Vendredi</h3><p>Jujutsu Kaisen, L'Attaque des Titans 20 h</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 Anime Sama. Tous droits réservés. 
+      <br>
+      Image tirées des Wikipédia respectifs des animés
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
