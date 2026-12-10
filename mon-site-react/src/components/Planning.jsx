@@ -2,7 +2,7 @@ import { jours } from '../data/Planning';
 
 export default function Planning() {
   return (
-    <section id="planning" aria-labelledby="titre-planning">
+    <section>
       <h2 id="titre-planning">Planning de la semaine</h2>
       <div className="week">
         {jours.map((j) => (

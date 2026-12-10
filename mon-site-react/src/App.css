@@ -219,3 +219,8 @@ img.poster {
   padding: 1rem 0;
   color: var(--muted);
 }
+
+nav a.active {
+  color: var(--accent);
+  font-weight: 700;
+}
